@@ -1,0 +1,128 @@
+<html>
+  <head>
+    <title>Pendaftaran Kursus</title>
+  </head>
+  <body>
+    <table width="520" border="1" cellspacing="0" cellpadding="0">
+      <tr>
+        <td bgcolor="#87CEEB" align="center" height="45">
+          <font color="red" size="5" face="Arial"
+            ><b>Pendaftaran Kursus</b></font
+          >
+        </td>
+      </tr>
+
+      <tr>
+        <td bgcolor="#a0a0a0">
+          <table width="100%" border="0" cellspacing="5" cellpadding="3">
+            <tr>
+              <td valign="top">
+                <h2><font face="Arial">Data Diri</font></h2>
+              </td>
+              <td></td>
+            </tr>
+            <tr>
+              <td width="150"><font face="Arial">Nama</font></td>
+              <td><input type="text" name="nama" size="25" /></td>
+            </tr>
+            <tr>
+              <td><font face="Arial">Nim</font></td>
+              <td><input type="text" name="nim" size="25" /></td>
+            </tr>
+            <tr>
+              <td><font face="Arial">E-mail</font></td>
+              <td><input type="text" name="email" size="25" /></td>
+            </tr>
+            <tr>
+              <td><font face="Arial">Tanggal Lahir</font></td>
+              <td>
+                <input
+                  type="text"
+                  name="tanggal"
+                  size="25"
+                  value="hh/bb/tttt"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td valign="top"><font face="Arial">Jenis Kelamin</font></td>
+              <td>
+                <font face="Arial">
+                  <input type="radio" name="jenis_kelamin" value="laki" />
+                  Laki-laki<br />
+                  <input type="radio" name="jenis_kelamin" value="perempuan" />
+                  Perempuan
+                </font>
+              </td>
+            </tr>
+            <tr>
+              <td valign="top">
+                <font face="Arial">Pilih Program Kursus</font>
+              </td>
+              <td>
+                <font face="Arial">
+                  <input type="checkbox" name="kursus" value="csharp" />
+                  C#<br />
+                  <input type="checkbox" name="kursus" value="java" />
+                  Java<br />
+                  <input type="checkbox" name="kursus" value="sql" /> SQL<br />
+                  <input type="checkbox" name="kursus" value="html_php" /> HTML
+                  dan PHP
+                </font>
+              </td>
+            </tr>
+            <tr>
+              <td><font face="Arial">Pilihan Hari/Jam Kursus</font></td>
+              <td>
+                <select name="hari_jam">
+                  <option value="senin_rabu_09">
+                    Senin - Rabu/09.00 - 11.00
+                  </option>
+                  <option value="senin_rabu_13">
+                    Senin - Rabu/13.00 - 15.00
+                  </option>
+                  <option value="selasa_kamis_09">
+                    Selasa - Kamis/09.00 - 11.00
+                  </option>
+                  <option value="selasa_kamis_13">
+                    Selasa - Kamis/13.00 - 15.00
+                  </option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" height="10"></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <tr>
+        <td bgcolor="#e07060">
+          <table width="100%" border="0" cellspacing="5" cellpadding="3">
+            <tr>
+              <td>
+                <font face="Arial"><b>Komentar Anda</b></font>
+              </td>
+            </tr>
+            <tr>
+              <td><textarea name="komentar" rows="5" cols="50"></textarea></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+
+      <tr>
+        <td bgcolor="#ffffff">
+          <table border="0" cellspacing="5" cellpadding="3">
+            <tr>
+              <td><input type="reset" value="Reset" /></td>
+              <td><input type="submit" value="Submit" /></td>
+              <td><input type="button" value="Cancel" /></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
