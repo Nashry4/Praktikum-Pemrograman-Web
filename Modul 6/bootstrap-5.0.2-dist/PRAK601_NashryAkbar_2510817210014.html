@@ -1,0 +1,321 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JPhotography</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <style>
+      .navbar {
+        padding-top: 25px;
+        padding-bottom: 25px;
+      }
+      .navbar-brand {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        color: black !important;
+      }
+      .navbar-nav .nav-link {
+        font-family: "Montserrat", sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 2px;
+        color: #777777 !important;
+        margin: 0 10px;
+      }
+      ul.navbar-nav li.nav-item a.nav-link:hover {
+        color: black !important;
+        font-weight: 600;
+      }
+      .navbar-nav .nav-link.active {
+        border: 1px solid #e0e0e0;
+        padding: 8px 25px;
+        color: black !important;
+      }
+      .hero-title {
+        font-family: "Playfair Display", serif;
+        font-size: medium;
+        color: black;
+        margin-bottom: 5px;
+      }
+      .hero-subtitle {
+        font-family: "Playfair Display", serif;
+        font-size: medium;
+        color: black;
+        margin-bottom: 5px;
+      }
+      .hero-caption {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 500;
+        font-size: 10px;
+        letter-spacing: 3px;
+        color: #a0a0a0;
+      }
+      ul.portofolio-filter {
+        margin-top: 8vh !important;
+      }
+      .portofolio-filter .nav-link {
+        font-family: "Playfair Display", serif;
+        font-size: small;
+        font-weight: 500;
+        color: #999999 !important;
+        letter-spacing: 2px;
+        padding: 6px 20px !important;
+        margin: 0 5px;
+        border: 1px solid transparent;
+      }
+      .portofolio-filter .nav-link:hover,
+      .portofolio-filter .nav-link.active {
+        color: black !important;
+        border: 1px solid #a0a0a0 !important;
+        background-color: white;
+      }
+      .katalogFoto {
+        height: 250px;
+        object-fit: cover;
+      }
+      .footerLogo {
+        font-family: "Playfair DIsplay", serif;
+        font-weight: 700;
+        font-size: 1.4rem;
+        color: black;
+        margin-bottom: 5px;
+      }
+      .footerCopyright {
+        font-family: "Montserrat", sans-serif;
+        font-size: 10px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        color: #a0a0a0;
+        margin-bottom: 20px;
+      }
+      .footerIcons {
+        color: #a0a0a0;
+        font-size: 14px;
+        margin: 0 10px;
+      }
+    </style>
+  </head>
+  <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">JPhotography</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuUtama"
+          aria-controls="menuUtama"
+          aria-expanded="false"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active rounded-pill" href="#">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">ABOUT ME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">PORTOFOLIO</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">CONTACT</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container text-center">
+      <h1 class="hero-title fw-bold mt-5">Hi. Hello.. I Am JohnDas...!</h1>
+      <h2 class="hero-subtitle fw-bold">
+        I Travel Around The World To Get The Best Photos.!
+      </h2>
+      <p class="hero-caption text-uppercase">
+        AWARD WINNING PHOTOGRAPHER / CINEMATOGRAPHER / WRITER
+      </p>
+    </div>
+
+    <div class="container text-center mb-4">
+      <ul class="nav justify-content-center flex-wrap portofolio-filter">
+        <li class="nav-item">
+          <a class="nav-link active rounded-pill" href="#">All</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link rounded-pill" href="#">Landscape</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link rounded-pill" href="#">Portrait</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link rounded-pill" href="#">Product</a>
+        </li>
+      </ul>
+    </div>
+
+    <div class="container mb-5">
+      <div class="row g-2">
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ85b1rovykp2jb_ISecJd0SjNqkcFau6qlfw&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://visualwilderness.com/wp-content/uploads/2015/12/Renewalvw-380x550.webp"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-EoI9Yq3Mhfv-wW3IdL--E2VU9CpsL77iUA&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://surl.li/vtiavu"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+      </div>
+
+      <div class="row g-2 mt-2">
+        <div class="col-6 col-md-3">
+          <img
+            src="https://surl.li/sgwglk"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTclh953vnV7TPcDxyGtsMVEK2j7Vd4v4RbQg&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-kckOIUxgTmNl5-v-GPilEKDH9k9cKIz6ZA&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRj_t-C5e7_l5Bt0CWOfaArrswq9vDaor1LQ&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+      </div>
+
+      <div class="row g-2 mt-2">
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6C7HEAuJGTSIS_yFikA4KO5w2Y5GRPwILMQ&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI381iSfG4ClyNKTaDtJ7qNpNt1-PHbdWGuQ&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqY91EarfpZaTWm1mrgdgbPBDK6tBG78edIQ&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnOXBtaSz0tRbAwZnjTqXtnAHhoM6nGWAxHA&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+      </div>
+
+      <div class="row g-2 mt-2">
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqYjHLaURKSFekhXjQljC6wMM6ZAIDIYKNQg&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZaJRF5wvwqG25oCf43OtRJjwj5RyG87fgg&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnZhMJEkwzHTk7JEGHRgTWQro5R3RvejXiNA&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+        <div class="col-6 col-md-3">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXL4AbUzTNe82tVBd6d3rTBxVm8lsFR9u75g&s"
+            class="img-fluid w-100 katalogFoto"
+            alt="foto"
+          />
+        </div>
+      </div>
+      <footer class="container text-center py-5">
+        <hr class="my-5 text-muted" />
+        <h4 class="footerLogo">JPhotography</h4>
+        <p class="footerCopyright">© Copyrights 2019. All Rights Reserved.</p>
+        <div class="footerIcons">
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-camera"></i
+          ></a>
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-behance"></i
+          ></a>
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-instagram"></i
+          ></a>
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-facebook"></i
+          ></a>
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-layers-half"></i
+          ></a>
+          <a href="#" class="link-secondary mx-2"
+            ><i class="bi bi-twitter-x"></i
+          ></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
